@@ -101,7 +101,7 @@ Anything that is being marked Critical or Safety, must be notified to @SirPolari
 ## Requires
 `**Requires:**`
 
-Using a # tag to a GitHub Issue number, or a phrase. List/Describe the general requirement/issue(s) that need to be completed before this issue can be started.
+Using a `#` tag to a GitHub Issue number, or a phrase. List/Describe the general requirement/issue(s) that need to be completed before this issue can be started.
 
 Use this field to link this issue to blocking issues that this issue depends on for content. A requires informs developers that this issue is part of a grouping and to not approach this subject, in whole, before other the linked aspects are put into place.
 
@@ -111,7 +111,8 @@ Use this field to link this issue to blocking issues that this issue depends on 
 * Use text or # tags, separated by commas for lists.
 
 ## Body Content
-`Clearly-state-what-is-this,why-do-we-need-this-and-what-will-it-fix`
+`Clearly-state-what-is-this, why-do-we-need-this-and-what-will-it-fix`
+
 `Additional-background-information`
 
 Use these two lines to describe first in short:
