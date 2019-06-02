@@ -1,9 +1,9 @@
-To keep things standardised, issues follow a templated format. All rows are optional to the issue writer but, any sections that have data should be filled in. Each section gives us an opportunity to capture valuable data, prioritize work and to establish a focus and mindset surrounding the issue. As such, issues should be filled out as best one can. 
+To keep things standardized, issues follow a templated format. All rows are optional to the issue writer but, any sections that have data should be filled in. Each section gives us an opportunity to capture valuable data, prioritize work and to establish a focus and mindset surrounding the issue. As such, issues should be filled out as best one can. 
 
-At the bottom of the page is a explaination in detail what each field should support.
+_At the bottom of the page is a explanation in detail of what each field should support._
 
 # The Template
-Not all fields are manadatory
+Not all fields are mandatory
 
 `**Requested by:**`
 
